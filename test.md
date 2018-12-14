@@ -1,1 +1,1 @@
-<div class=text-justify> your-text-here </div>
+<div style="text-align: justify;"> your-text-here </div>
